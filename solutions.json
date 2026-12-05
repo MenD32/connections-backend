@@ -118810,32 +118810,388 @@
     ]
   },
   "2026-12-21": {
-    "status": "ERROR",
-    "errors": [
-      "Not Found"
+    "status": "OK",
+    "id": 1416,
+    "print_date": "2026-12-21",
+    "editor": "Wyna Liu",
+    "categories": [
+      {
+        "title": "INFORMAL WORDS FOR FOOD",
+        "cards": [
+          {
+            "content": "CHOW",
+            "position": 11
+          },
+          {
+            "content": "EATS",
+            "position": 15
+          },
+          {
+            "content": "GRUB",
+            "position": 3
+          },
+          {
+            "content": "NOSH",
+            "position": 13
+          }
+        ]
+      },
+      {
+        "title": "PARTS OF A VIOLIN",
+        "cards": [
+          {
+            "content": "BRIDGE",
+            "position": 1
+          },
+          {
+            "content": "NECK",
+            "position": 7
+          },
+          {
+            "content": "PEGS",
+            "position": 14
+          },
+          {
+            "content": "STRINGS",
+            "position": 9
+          }
+        ]
+      },
+      {
+        "title": "GYMNASTICS JUMPS",
+        "cards": [
+          {
+            "content": "PIKE",
+            "position": 6
+          },
+          {
+            "content": "SPLIT",
+            "position": 8
+          },
+          {
+            "content": "STRADDLE",
+            "position": 4
+          },
+          {
+            "content": "TUCK",
+            "position": 12
+          }
+        ]
+      },
+      {
+        "title": "ANIMALS THAT CAN PRECEDE THE WORD \"HOLE\"",
+        "cards": [
+          {
+            "content": "FOX",
+            "position": 5
+          },
+          {
+            "content": "PIGEON",
+            "position": 10
+          },
+          {
+            "content": "RABBIT",
+            "position": 0
+          },
+          {
+            "content": "WORM",
+            "position": 2
+          }
+        ]
+      }
     ],
-    "results": []
+    "stream": "daily",
+    "tags": [
+      "variant:4x4"
+    ]
   },
   "2026-12-22": {
-    "status": "ERROR",
-    "errors": [
-      "Not Found"
+    "status": "OK",
+    "id": 1418,
+    "print_date": "2026-12-22",
+    "editor": "Wyna Liu",
+    "categories": [
+      {
+        "title": "KINDS OF BEANS",
+        "cards": [
+          {
+            "content": "BUTTER",
+            "position": 0
+          },
+          {
+            "content": "GREEN",
+            "position": 11
+          },
+          {
+            "content": "KIDNEY",
+            "position": 6
+          },
+          {
+            "content": "NAVY",
+            "position": 13
+          }
+        ]
+      },
+      {
+        "title": "PLAY MUSIC OFF THE CUFF",
+        "cards": [
+          {
+            "content": "IMPROVISE",
+            "position": 14
+          },
+          {
+            "content": "JAM",
+            "position": 3
+          },
+          {
+            "content": "NOODLE",
+            "position": 1
+          },
+          {
+            "content": "RIFF",
+            "position": 9
+          }
+        ]
+      },
+      {
+        "title": "THINGS WITH SLATS",
+        "cards": [
+          {
+            "content": "BLINDS",
+            "position": 15
+          },
+          {
+            "content": "CRIB",
+            "position": 5
+          },
+          {
+            "content": "PALLET",
+            "position": 10
+          },
+          {
+            "content": "PARK BENCH",
+            "position": 12
+          }
+        ]
+      },
+      {
+        "title": "ELBOW ___",
+        "cards": [
+          {
+            "content": "GREASE",
+            "position": 2
+          },
+          {
+            "content": "JOINT",
+            "position": 7
+          },
+          {
+            "content": "MACARONI",
+            "position": 4
+          },
+          {
+            "content": "ROOM",
+            "position": 8
+          }
+        ]
+      }
     ],
-    "results": []
+    "stream": "daily",
+    "tags": [
+      "variant:4x4"
+    ]
   },
   "2026-12-23": {
-    "status": "ERROR",
-    "errors": [
-      "Not Found"
+    "status": "OK",
+    "id": 1421,
+    "print_date": "2026-12-23",
+    "editor": "Wyna Liu",
+    "categories": [
+      {
+        "title": "PIECE OF MUSIC",
+        "cards": [
+          {
+            "content": "CUT",
+            "position": 1
+          },
+          {
+            "content": "NUMBER",
+            "position": 11
+          },
+          {
+            "content": "SONG",
+            "position": 6
+          },
+          {
+            "content": "TRACK",
+            "position": 9
+          }
+        ]
+      },
+      {
+        "title": "ASIAN CURRENCIES",
+        "cards": [
+          {
+            "content": "DONG",
+            "position": 15
+          },
+          {
+            "content": "WON",
+            "position": 2
+          },
+          {
+            "content": "YEN",
+            "position": 10
+          },
+          {
+            "content": "YUAN",
+            "position": 4
+          }
+        ]
+      },
+      {
+        "title": "RECURRING HARRISON FORD CHARACTERS, FAMILIARLY",
+        "cards": [
+          {
+            "content": "HAN",
+            "position": 0
+          },
+          {
+            "content": "INDIANA",
+            "position": 14
+          },
+          {
+            "content": "JACK",
+            "position": 5
+          },
+          {
+            "content": "RICK",
+            "position": 12
+          }
+        ]
+      },
+      {
+        "title": "STARTS OF CITRUS FRUITS",
+        "cards": [
+          {
+            "content": "CLEMENT",
+            "position": 8
+          },
+          {
+            "content": "GRAPE",
+            "position": 7
+          },
+          {
+            "content": "ORANG",
+            "position": 13
+          },
+          {
+            "content": "TANG",
+            "position": 3
+          }
+        ]
+      }
     ],
-    "results": []
+    "stream": "daily",
+    "tags": [
+      "variant:4x4"
+    ]
   },
   "2026-12-24": {
-    "status": "ERROR",
-    "errors": [
-      "Not Found"
+    "status": "OK",
+    "id": 1420,
+    "print_date": "2026-12-24",
+    "editor": "Wyna Liu",
+    "categories": [
+      {
+        "title": "JUNCTURE",
+        "cards": [
+          {
+            "content": "CHAPTER",
+            "position": 0
+          },
+          {
+            "content": "PHASE",
+            "position": 15
+          },
+          {
+            "content": "POINT",
+            "position": 3
+          },
+          {
+            "content": "STAGE",
+            "position": 10
+          }
+        ]
+      },
+      {
+        "title": "THINGS CALCULATED IN GEOMETRY",
+        "cards": [
+          {
+            "content": "ANGLE",
+            "position": 11
+          },
+          {
+            "content": "AREA",
+            "position": 5
+          },
+          {
+            "content": "LENGTH",
+            "position": 14
+          },
+          {
+            "content": "VOLUME",
+            "position": 2
+          }
+        ]
+      },
+      {
+        "title": "BREADMAKING VERBS",
+        "cards": [
+          {
+            "content": "BAKE",
+            "position": 13
+          },
+          {
+            "content": "KNEAD",
+            "position": 6
+          },
+          {
+            "content": "PROOF",
+            "position": 8
+          },
+          {
+            "content": "SCORE",
+            "position": 1
+          }
+        ]
+      },
+      {
+        "title": "ENDING IN SYNONYMS FOR \"PRUDENT\"",
+        "cards": [
+          {
+            "content": "CLOCKWISE",
+            "position": 7
+          },
+          {
+            "content": "INSPIRATIONAL",
+            "position": 12
+          },
+          {
+            "content": "MASSAGE",
+            "position": 4
+          },
+          {
+            "content": "ULTRASOUND",
+            "position": 9
+          }
+        ]
+      }
     ],
-    "results": []
+    "stream": "daily",
+    "tags": [
+      "variant:4x4"
+    ]
   },
   "2026-12-25": {
     "status": "OK",
@@ -118934,32 +119290,388 @@
     ]
   },
   "2026-12-26": {
-    "status": "ERROR",
-    "errors": [
-      "Not Found"
+    "status": "OK",
+    "id": 1417,
+    "print_date": "2026-12-26",
+    "editor": "Wyna Liu",
+    "categories": [
+      {
+        "title": "MOVE UP AND DOWN",
+        "cards": [
+          {
+            "content": "BOB",
+            "position": 0
+          },
+          {
+            "content": "BOP",
+            "position": 6
+          },
+          {
+            "content": "BOUNCE",
+            "position": 11
+          },
+          {
+            "content": "NOD",
+            "position": 3
+          }
+        ]
+      },
+      {
+        "title": "NEGATIVE PREFIXES",
+        "cards": [
+          {
+            "content": "ANTI",
+            "position": 13
+          },
+          {
+            "content": "DIS",
+            "position": 7
+          },
+          {
+            "content": "NON",
+            "position": 2
+          },
+          {
+            "content": "UN",
+            "position": 10
+          }
+        ]
+      },
+      {
+        "title": "KINDS OF JEANS",
+        "cards": [
+          {
+            "content": "BLUE",
+            "position": 8
+          },
+          {
+            "content": "BOYFRIEND",
+            "position": 14
+          },
+          {
+            "content": "MOM",
+            "position": 5
+          },
+          {
+            "content": "SKINNY",
+            "position": 12
+          }
+        ]
+      },
+      {
+        "title": "UNIT OF A POTATO-BASED SNACK",
+        "cards": [
+          {
+            "content": "CHIP",
+            "position": 15
+          },
+          {
+            "content": "FRY",
+            "position": 1
+          },
+          {
+            "content": "SKIN",
+            "position": 9
+          },
+          {
+            "content": "TOT",
+            "position": 4
+          }
+        ]
+      }
     ],
-    "results": []
+    "stream": "daily",
+    "tags": [
+      "variant:4x4"
+    ]
   },
   "2026-12-27": {
-    "status": "ERROR",
-    "errors": [
-      "Not Found"
+    "status": "OK",
+    "id": 1419,
+    "print_date": "2026-12-27",
+    "editor": "Wyna Liu",
+    "categories": [
+      {
+        "title": "TOUGH SITUATION",
+        "cards": [
+          {
+            "content": "FIX",
+            "position": 9
+          },
+          {
+            "content": "JAM",
+            "position": 1
+          },
+          {
+            "content": "PICKLE",
+            "position": 13
+          },
+          {
+            "content": "SCRAPE",
+            "position": 4
+          }
+        ]
+      },
+      {
+        "title": "SEEN AROUND A FIREPLACE",
+        "cards": [
+          {
+            "content": "GRATE",
+            "position": 10
+          },
+          {
+            "content": "LOG",
+            "position": 0
+          },
+          {
+            "content": "POKER",
+            "position": 15
+          },
+          {
+            "content": "SCREEN",
+            "position": 6
+          }
+        ]
+      },
+      {
+        "title": "THINGS A DJ MIGHT DO",
+        "cards": [
+          {
+            "content": "LOOP",
+            "position": 14
+          },
+          {
+            "content": "MIX",
+            "position": 8
+          },
+          {
+            "content": "SAMPLE",
+            "position": 7
+          },
+          {
+            "content": "SCRATCH",
+            "position": 5
+          }
+        ]
+      },
+      {
+        "title": "ENDING IN BINDING MATERIALS",
+        "cards": [
+          {
+            "content": "AMICABLE",
+            "position": 12
+          },
+          {
+            "content": "EUROPE",
+            "position": 11
+          },
+          {
+            "content": "HAYWIRE",
+            "position": 2
+          },
+          {
+            "content": "RECORD",
+            "position": 3
+          }
+        ]
+      }
     ],
-    "results": []
+    "stream": "daily",
+    "tags": [
+      "variant:4x4"
+    ]
   },
   "2026-12-28": {
-    "status": "ERROR",
-    "errors": [
-      "Not Found"
+    "status": "OK",
+    "id": 1423,
+    "print_date": "2026-12-28",
+    "editor": "Wyna Liu",
+    "categories": [
+      {
+        "title": "DEAL WITH",
+        "cards": [
+          {
+            "content": "ADDRESS",
+            "position": 11
+          },
+          {
+            "content": "FIELD",
+            "position": 5
+          },
+          {
+            "content": "HANDLE",
+            "position": 8
+          },
+          {
+            "content": "TACKLE",
+            "position": 14
+          }
+        ]
+      },
+      {
+        "title": "BOXING PUNCHES",
+        "cards": [
+          {
+            "content": "CROSS",
+            "position": 2
+          },
+          {
+            "content": "HOOK",
+            "position": 4
+          },
+          {
+            "content": "JAB",
+            "position": 12
+          },
+          {
+            "content": "UPPERCUT",
+            "position": 15
+          }
+        ]
+      },
+      {
+        "title": "INTERFACE CONTROLS",
+        "cards": [
+          {
+            "content": "BUTTON",
+            "position": 0
+          },
+          {
+            "content": "KNOB",
+            "position": 6
+          },
+          {
+            "content": "SLIDER",
+            "position": 13
+          },
+          {
+            "content": "SWITCH",
+            "position": 9
+          }
+        ]
+      },
+      {
+        "title": "___SHOT",
+        "cards": [
+          {
+            "content": "HOT",
+            "position": 1
+          },
+          {
+            "content": "MOON",
+            "position": 3
+          },
+          {
+            "content": "RIM",
+            "position": 10
+          },
+          {
+            "content": "SNAP",
+            "position": 7
+          }
+        ]
+      }
     ],
-    "results": []
+    "stream": "daily",
+    "tags": [
+      "variant:4x4"
+    ]
   },
   "2026-12-29": {
-    "status": "ERROR",
-    "errors": [
-      "Not Found"
+    "status": "OK",
+    "id": 1422,
+    "print_date": "2026-12-29",
+    "editor": "Wyna Liu",
+    "categories": [
+      {
+        "title": "FRUITS",
+        "cards": [
+          {
+            "content": "CHERRY",
+            "position": 3
+          },
+          {
+            "content": "GRAPE",
+            "position": 8
+          },
+          {
+            "content": "ORANGE",
+            "position": 14
+          },
+          {
+            "content": "PLUM",
+            "position": 5
+          }
+        ]
+      },
+      {
+        "title": "THINGS PASSED DOWN THROUGH GENERATIONS",
+        "cards": [
+          {
+            "content": "GENE",
+            "position": 12
+          },
+          {
+            "content": "HEIRLOOM",
+            "position": 4
+          },
+          {
+            "content": "SURNAME",
+            "position": 15
+          },
+          {
+            "content": "TRADITION",
+            "position": 9
+          }
+        ]
+      },
+      {
+        "title": "BEST DIRECTOR WINNING MOVIES OF THE 2010S",
+        "cards": [
+          {
+            "content": "BIRDMAN",
+            "position": 11
+          },
+          {
+            "content": "GRAVITY",
+            "position": 1
+          },
+          {
+            "content": "PARASITE",
+            "position": 13
+          },
+          {
+            "content": "ROMA",
+            "position": 6
+          }
+        ]
+      },
+      {
+        "title": "STARTING WITH COMPLAINING WORDS",
+        "cards": [
+          {
+            "content": "BEEFSTEAK",
+            "position": 7
+          },
+          {
+            "content": "CARPET",
+            "position": 0
+          },
+          {
+            "content": "MOANA",
+            "position": 10
+          },
+          {
+            "content": "OBJECTIVITY",
+            "position": 2
+          }
+        ]
+      }
     ],
-    "results": []
+    "stream": "daily",
+    "tags": [
+      "variant:4x4"
+    ]
   },
   "2026-12-30": {
     "status": "ERROR",
@@ -119168,6 +119880,13 @@
     "results": []
   },
   "2027-01-03": {
+    "status": "ERROR",
+    "errors": [
+      "Not Found"
+    ],
+    "results": []
+  },
+  "2027-01-04": {
     "status": "ERROR",
     "errors": [
       "Not Found"
