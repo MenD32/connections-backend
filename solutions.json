@@ -119482,11 +119482,100 @@
     ]
   },
   "2026-12-28": {
-    "status": "ERROR",
-    "errors": [
-      "Not Found"
+    "status": "OK",
+    "id": 1432,
+    "print_date": "2026-12-28",
+    "editor": "Wyna Liu",
+    "categories": [
+      {
+        "title": "SMALL BIT OF LIQUID",
+        "cards": [
+          {
+            "content": "BEAD",
+            "position": 2
+          },
+          {
+            "content": "DROP",
+            "position": 5
+          },
+          {
+            "content": "GLOBULE",
+            "position": 15
+          },
+          {
+            "content": "TEAR",
+            "position": 10
+          }
+        ]
+      },
+      {
+        "title": "STRUCTURAL SUPPORTS",
+        "cards": [
+          {
+            "content": "BRACE",
+            "position": 6
+          },
+          {
+            "content": "POST",
+            "position": 14
+          },
+          {
+            "content": "STRUT",
+            "position": 12
+          },
+          {
+            "content": "STUD",
+            "position": 3
+          }
+        ]
+      },
+      {
+        "title": "THINGS SUSPENDED OVERHEAD",
+        "cards": [
+          {
+            "content": "CHANDELIER",
+            "position": 9
+          },
+          {
+            "content": "MISTLETOE",
+            "position": 13
+          },
+          {
+            "content": "MOBILE",
+            "position": 0
+          },
+          {
+            "content": "PIÑATA",
+            "position": 7
+          }
+        ]
+      },
+      {
+        "title": "EMBROIDERY SUPPLIES",
+        "cards": [
+          {
+            "content": "FABRIC",
+            "position": 11
+          },
+          {
+            "content": "FLOSS",
+            "position": 4
+          },
+          {
+            "content": "HOOP",
+            "position": 1
+          },
+          {
+            "content": "NEEDLE",
+            "position": 8
+          }
+        ]
+      }
     ],
-    "results": []
+    "stream": "daily",
+    "tags": [
+      "variant:4x4"
+    ]
   },
   "2026-12-29": {
     "status": "OK",
@@ -119585,11 +119674,100 @@
     ]
   },
   "2026-12-30": {
-    "status": "ERROR",
-    "errors": [
-      "Not Found"
+    "status": "OK",
+    "id": 1430,
+    "print_date": "2026-12-30",
+    "editor": "Wyna Liu",
+    "categories": [
+      {
+        "title": "WITHOUT",
+        "cards": [
+          {
+            "content": "LACKING",
+            "position": 15
+          },
+          {
+            "content": "MINUS",
+            "position": 5
+          },
+          {
+            "content": "OUT OF",
+            "position": 2
+          },
+          {
+            "content": "SANS",
+            "position": 12
+          }
+        ]
+      },
+      {
+        "title": "VERY FAST",
+        "cards": [
+          {
+            "content": "FURIOUS",
+            "position": 9
+          },
+          {
+            "content": "LIGHTNING",
+            "position": 7
+          },
+          {
+            "content": "METEORIC",
+            "position": 14
+          },
+          {
+            "content": "SUPERSONIC",
+            "position": 0
+          }
+        ]
+      },
+      {
+        "title": "ISLE OF ___ PLACES",
+        "cards": [
+          {
+            "content": "DOGS",
+            "position": 6
+          },
+          {
+            "content": "MAN",
+            "position": 1
+          },
+          {
+            "content": "SKYE",
+            "position": 13
+          },
+          {
+            "content": "WIGHT",
+            "position": 11
+          }
+        ]
+      },
+      {
+        "title": "HOMOPHONES OF TERMS FOR FEMALE ANIMALS",
+        "cards": [
+          {
+            "content": "DOUGH",
+            "position": 4
+          },
+          {
+            "content": "PHILLY",
+            "position": 10
+          },
+          {
+            "content": "TIGRIS",
+            "position": 8
+          },
+          {
+            "content": "YOU",
+            "position": 3
+          }
+        ]
+      }
     ],
-    "results": []
+    "stream": "daily",
+    "tags": [
+      "variant:4x4"
+    ]
   },
   "2026-12-31": {
     "status": "OK",
@@ -119784,25 +119962,292 @@
     ]
   },
   "2027-01-02": {
-    "status": "ERROR",
-    "errors": [
-      "Not Found"
+    "status": "OK",
+    "id": 1427,
+    "print_date": "2027-01-02",
+    "editor": "Wyna Liu",
+    "categories": [
+      {
+        "title": "FLUB",
+        "cards": [
+          {
+            "content": "BLOW",
+            "position": 12
+          },
+          {
+            "content": "BOBBLE",
+            "position": 9
+          },
+          {
+            "content": "BUMBLE",
+            "position": 1
+          },
+          {
+            "content": "MUFF",
+            "position": 15
+          }
+        ]
+      },
+      {
+        "title": "KINDS OF JARS",
+        "cards": [
+          {
+            "content": "COOKIE",
+            "position": 5
+          },
+          {
+            "content": "MASON",
+            "position": 10
+          },
+          {
+            "content": "SWEAR",
+            "position": 13
+          },
+          {
+            "content": "TIP",
+            "position": 7
+          }
+        ]
+      },
+      {
+        "title": "WOODWORKING TRADES",
+        "cards": [
+          {
+            "content": "CARPENTER",
+            "position": 6
+          },
+          {
+            "content": "COOPER",
+            "position": 3
+          },
+          {
+            "content": "JOINER",
+            "position": 14
+          },
+          {
+            "content": "LUTHIER",
+            "position": 11
+          }
+        ]
+      },
+      {
+        "title": "___MOON GETAWAYS",
+        "cards": [
+          {
+            "content": "BABY",
+            "position": 8
+          },
+          {
+            "content": "BUDDY",
+            "position": 0
+          },
+          {
+            "content": "HONEY",
+            "position": 4
+          },
+          {
+            "content": "MINI",
+            "position": 2
+          }
+        ]
+      }
     ],
-    "results": []
+    "stream": "daily",
+    "tags": [
+      "variant:4x4"
+    ]
   },
   "2027-01-03": {
-    "status": "ERROR",
-    "errors": [
-      "Not Found"
+    "status": "OK",
+    "id": 1431,
+    "print_date": "2027-01-03",
+    "editor": "Wyna Liu",
+    "categories": [
+      {
+        "title": "FORMAL GATHERINGS",
+        "cards": [
+          {
+            "content": "BALL",
+            "position": 12
+          },
+          {
+            "content": "BANQUET",
+            "position": 15
+          },
+          {
+            "content": "GALA",
+            "position": 4
+          },
+          {
+            "content": "RECEPTION",
+            "position": 10
+          }
+        ]
+      },
+      {
+        "title": "MAKE MORE EXCITING, WITH \"UP\"",
+        "cards": [
+          {
+            "content": "JAZZ",
+            "position": 8
+          },
+          {
+            "content": "JUICE",
+            "position": 0
+          },
+          {
+            "content": "PUNCH",
+            "position": 6
+          },
+          {
+            "content": "SPICE",
+            "position": 11
+          }
+        ]
+      },
+      {
+        "title": "TV SHOWS CENTERED AROUND MUSIC",
+        "cards": [
+          {
+            "content": "EMPIRE",
+            "position": 7
+          },
+          {
+            "content": "FAME",
+            "position": 2
+          },
+          {
+            "content": "GLEE",
+            "position": 9
+          },
+          {
+            "content": "NASHVILLE",
+            "position": 13
+          }
+        ]
+      },
+      {
+        "title": "THINGS THAT CAN SHOW A FACE IN PROFILE",
+        "cards": [
+          {
+            "content": "CAMEO",
+            "position": 3
+          },
+          {
+            "content": "COIN",
+            "position": 1
+          },
+          {
+            "content": "MUG SHOT",
+            "position": 14
+          },
+          {
+            "content": "SILHOUETTE",
+            "position": 5
+          }
+        ]
+      }
     ],
-    "results": []
+    "stream": "daily",
+    "tags": [
+      "variant:4x4"
+    ]
   },
   "2027-01-04": {
-    "status": "ERROR",
-    "errors": [
-      "Not Found"
+    "status": "OK",
+    "id": 1426,
+    "print_date": "2027-01-04",
+    "editor": "Wyna Liu",
+    "categories": [
+      {
+        "title": "NO LONGER A BUD",
+        "cards": [
+          {
+            "content": "BLOSSOMING",
+            "position": 14
+          },
+          {
+            "content": "FLOWERING",
+            "position": 12
+          },
+          {
+            "content": "IN BLOOM",
+            "position": 4
+          },
+          {
+            "content": "OPEN",
+            "position": 2
+          }
+        ]
+      },
+      {
+        "title": "STOCK NAMES FOR PETS",
+        "cards": [
+          {
+            "content": "FLUFFY",
+            "position": 10
+          },
+          {
+            "content": "POLLY",
+            "position": 7
+          },
+          {
+            "content": "SPOT",
+            "position": 8
+          },
+          {
+            "content": "WHISKERS",
+            "position": 15
+          }
+        ]
+      },
+      {
+        "title": "BATTERY DESCRIPTORS",
+        "cards": [
+          {
+            "content": "BUTTON",
+            "position": 5
+          },
+          {
+            "content": "DRY CELL",
+            "position": 11
+          },
+          {
+            "content": "LITHIUM",
+            "position": 1
+          },
+          {
+            "content": "RECHARGEABLE",
+            "position": 13
+          }
+        ]
+      },
+      {
+        "title": "ENDING WITH DEODORANT BRANDS",
+        "cards": [
+          {
+            "content": "BACHELOR'S DEGREE",
+            "position": 9
+          },
+          {
+            "content": "BATTLE AXE",
+            "position": 6
+          },
+          {
+            "content": "SMELLS LIKE TEEN SPIRIT",
+            "position": 3
+          },
+          {
+            "content": "TRADE SECRET",
+            "position": 0
+          }
+        ]
+      }
     ],
-    "results": []
+    "stream": "daily",
+    "tags": [
+      "variant:4x4"
+    ]
   },
   "2027-01-05": {
     "status": "ERROR",
@@ -119833,11 +120278,100 @@
     "results": []
   },
   "2027-01-09": {
-    "status": "ERROR",
-    "errors": [
-      "Not Found"
+    "status": "OK",
+    "id": 1425,
+    "print_date": "2027-01-09",
+    "editor": "Wyna Liu",
+    "categories": [
+      {
+        "title": "KINDS OF LIGHT",
+        "cards": [
+          {
+            "content": "BEAM",
+            "position": 0
+          },
+          {
+            "content": "FLASH",
+            "position": 10
+          },
+          {
+            "content": "GLARE",
+            "position": 15
+          },
+          {
+            "content": "GLOW",
+            "position": 8
+          }
+        ]
+      },
+      {
+        "title": "NATIONAL EMBLEMS",
+        "cards": [
+          {
+            "content": "ANTHEM",
+            "position": 12
+          },
+          {
+            "content": "FLAG",
+            "position": 3
+          },
+          {
+            "content": "MOTTO",
+            "position": 11
+          },
+          {
+            "content": "SEAL",
+            "position": 6
+          }
+        ]
+      },
+      {
+        "title": "ARISE (FROM)",
+        "cards": [
+          {
+            "content": "FLOW",
+            "position": 9
+          },
+          {
+            "content": "ISSUE",
+            "position": 13
+          },
+          {
+            "content": "SPRING",
+            "position": 2
+          },
+          {
+            "content": "STEM",
+            "position": 4
+          }
+        ]
+      },
+      {
+        "title": "STARTING WITH PEOPLE IN CHARGE",
+        "cards": [
+          {
+            "content": "ARMCHAIR",
+            "position": 1
+          },
+          {
+            "content": "EMBOSS",
+            "position": 5
+          },
+          {
+            "content": "MISCHIEF",
+            "position": 14
+          },
+          {
+            "content": "NOTEHEAD",
+            "position": 7
+          }
+        ]
+      }
     ],
-    "results": []
+    "stream": "daily",
+    "tags": [
+      "variant:4x4"
+    ]
   },
   "2027-01-10": {
     "status": "ERROR",
@@ -119845,5 +120379,101 @@
       "Not Found"
     ],
     "results": []
+  },
+  "2027-01-11": {
+    "status": "OK",
+    "id": 1428,
+    "print_date": "2027-01-11",
+    "editor": "Wyna Liu",
+    "categories": [
+      {
+        "title": "SUBSTANTIAL, AS A MEAL",
+        "cards": [
+          {
+            "content": "FILLING",
+            "position": 13
+          },
+          {
+            "content": "HEARTY",
+            "position": 15
+          },
+          {
+            "content": "HEAVY",
+            "position": 8
+          },
+          {
+            "content": "RICH",
+            "position": 0
+          }
+        ]
+      },
+      {
+        "title": "MATERIALS USED TO FILL GAPS",
+        "cards": [
+          {
+            "content": "CAULK",
+            "position": 9
+          },
+          {
+            "content": "GROUT",
+            "position": 12
+          },
+          {
+            "content": "MORTAR",
+            "position": 2
+          },
+          {
+            "content": "PUTTY",
+            "position": 5
+          }
+        ]
+      },
+      {
+        "title": "SYMBOLS ABOVE NUMBER KEYS",
+        "cards": [
+          {
+            "content": "AT",
+            "position": 14
+          },
+          {
+            "content": "DOLLAR",
+            "position": 1
+          },
+          {
+            "content": "PERCENT",
+            "position": 10
+          },
+          {
+            "content": "POUND",
+            "position": 7
+          }
+        ]
+      },
+      {
+        "title": "STARTING WITH NUISANCES",
+        "cards": [
+          {
+            "content": "BRATWURST",
+            "position": 11
+          },
+          {
+            "content": "PAINTED",
+            "position": 6
+          },
+          {
+            "content": "PESTLE",
+            "position": 4
+          },
+          {
+            "content": "PILLOW",
+            "position": 3
+          }
+        ]
+      }
+    ],
+    "stream": "daily",
+    "tags": [
+      "variant:4x4"
+    ]
   }
 }
