@@ -119509,27 +119509,6 @@
         ]
       },
       {
-        "title": "STRUCTURAL SUPPORTS",
-        "cards": [
-          {
-            "content": "BRACE",
-            "position": 6
-          },
-          {
-            "content": "POST",
-            "position": 14
-          },
-          {
-            "content": "STRUT",
-            "position": 12
-          },
-          {
-            "content": "STUD",
-            "position": 3
-          }
-        ]
-      },
-      {
         "title": "THINGS SUSPENDED OVERHEAD",
         "cards": [
           {
@@ -119547,6 +119526,27 @@
           {
             "content": "PIÑATA",
             "position": 7
+          }
+        ]
+      },
+      {
+        "title": "STRUCTURAL SUPPORTS",
+        "cards": [
+          {
+            "content": "BRACE",
+            "position": 6
+          },
+          {
+            "content": "POST",
+            "position": 14
+          },
+          {
+            "content": "STRUT",
+            "position": 12
+          },
+          {
+            "content": "STUD",
+            "position": 3
           }
         ]
       },
@@ -119722,7 +119722,7 @@
         ]
       },
       {
-        "title": "ISLE OF ___ PLACES",
+        "title": "ISLE OF ___",
         "cards": [
           {
             "content": "DOGS",
@@ -120305,27 +120305,6 @@
         ]
       },
       {
-        "title": "NATIONAL EMBLEMS",
-        "cards": [
-          {
-            "content": "ANTHEM",
-            "position": 12
-          },
-          {
-            "content": "FLAG",
-            "position": 3
-          },
-          {
-            "content": "MOTTO",
-            "position": 11
-          },
-          {
-            "content": "SEAL",
-            "position": 6
-          }
-        ]
-      },
-      {
         "title": "ARISE (FROM)",
         "cards": [
           {
@@ -120347,7 +120326,28 @@
         ]
       },
       {
-        "title": "STARTING WITH PEOPLE IN CHARGE",
+        "title": "NATIONAL EMBLEMS",
+        "cards": [
+          {
+            "content": "ANTHEM",
+            "position": 12
+          },
+          {
+            "content": "FLAG",
+            "position": 3
+          },
+          {
+            "content": "MOTTO",
+            "position": 11
+          },
+          {
+            "content": "SEAL",
+            "position": 6
+          }
+        ]
+      },
+      {
+        "title": "ENDING IN PEOPLE IN CHARGE",
         "cards": [
           {
             "content": "ARMCHAIR",
@@ -120429,7 +120429,7 @@
         ]
       },
       {
-        "title": "SYMBOLS ABOVE NUMBER KEYS",
+        "title": "SYMBOLS ABOVE NUMBERS ON A KEYBOARD",
         "cards": [
           {
             "content": "AT",
@@ -120592,5 +120592,101 @@
       "Not Found"
     ],
     "results": []
+  },
+  "2027-01-16": {
+    "status": "OK",
+    "id": 1418,
+    "print_date": "2027-01-16",
+    "editor": "Wyna Liu",
+    "categories": [
+      {
+        "title": "KINDS OF BEANS",
+        "cards": [
+          {
+            "content": "BUTTER",
+            "position": 0
+          },
+          {
+            "content": "GREEN",
+            "position": 11
+          },
+          {
+            "content": "KIDNEY",
+            "position": 6
+          },
+          {
+            "content": "NAVY",
+            "position": 13
+          }
+        ]
+      },
+      {
+        "title": "PLAY MUSIC OFF THE CUFF",
+        "cards": [
+          {
+            "content": "IMPROVISE",
+            "position": 14
+          },
+          {
+            "content": "JAM",
+            "position": 3
+          },
+          {
+            "content": "NOODLE",
+            "position": 1
+          },
+          {
+            "content": "RIFF",
+            "position": 9
+          }
+        ]
+      },
+      {
+        "title": "THINGS WITH SLATS",
+        "cards": [
+          {
+            "content": "BLINDS",
+            "position": 15
+          },
+          {
+            "content": "CRIB",
+            "position": 5
+          },
+          {
+            "content": "PALLET",
+            "position": 10
+          },
+          {
+            "content": "PARK BENCH",
+            "position": 12
+          }
+        ]
+      },
+      {
+        "title": "ELBOW ___",
+        "cards": [
+          {
+            "content": "GREASE",
+            "position": 2
+          },
+          {
+            "content": "JOINT",
+            "position": 7
+          },
+          {
+            "content": "MACARONI",
+            "position": 4
+          },
+          {
+            "content": "ROOM",
+            "position": 8
+          }
+        ]
+      }
+    ],
+    "stream": "daily",
+    "tags": [
+      "variant:4x4"
+    ]
   }
 }
