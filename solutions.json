@@ -120277,7 +120277,7 @@
         ]
       },
       {
-        "title": "\"CALM DOWN\"",
+        "title": "\"STAY CALM\"",
         "cards": [
           {
             "content": "BREATHE",
@@ -120586,7 +120586,7 @@
         ]
       },
       {
-        "title": "THINGS YOU CAN DO TO A CHECKER",
+        "title": "ACTIONS IN CHECKERS",
         "cards": [
           {
             "content": "CAPTURE",
@@ -121230,27 +121230,6 @@
     "editor": "Wyna Liu",
     "categories": [
       {
-        "title": "MENU BAR HEADINGS",
-        "cards": [
-          {
-            "content": "EDIT",
-            "position": 15
-          },
-          {
-            "content": "FILE",
-            "position": 0
-          },
-          {
-            "content": "VIEW",
-            "position": 7
-          },
-          {
-            "content": "WINDOW",
-            "position": 10
-          }
-        ]
-      },
-      {
         "title": "SOIL TYPES",
         "cards": [
           {
@@ -121268,6 +121247,27 @@
           {
             "content": "SILT",
             "position": 11
+          }
+        ]
+      },
+      {
+        "title": "MENU BAR HEADINGS",
+        "cards": [
+          {
+            "content": "EDIT",
+            "position": 15
+          },
+          {
+            "content": "FILE",
+            "position": 0
+          },
+          {
+            "content": "VIEW",
+            "position": 7
+          },
+          {
+            "content": "WINDOW",
+            "position": 10
           }
         ]
       },
@@ -121382,16 +121382,16 @@
             "position": 8
           },
           {
+            "content": "HONCHO",
+            "position": 13
+          },
+          {
             "content": "KARAOKE",
             "position": 2
           },
           {
             "content": "SAKE",
             "position": 5
-          },
-          {
-            "content": "SKOSH",
-            "position": 13
           }
         ]
       },
@@ -121437,6 +121437,13 @@
     "results": []
   },
   "2027-01-22": {
+    "status": "ERROR",
+    "errors": [
+      "Not Found"
+    ],
+    "results": []
+  },
+  "2027-01-23": {
     "status": "ERROR",
     "errors": [
       "Not Found"
