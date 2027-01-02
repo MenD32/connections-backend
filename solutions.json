@@ -121018,11 +121018,100 @@
     ]
   },
   "2027-01-13": {
-    "status": "ERROR",
-    "errors": [
-      "Not Found"
+    "status": "OK",
+    "id": 1448,
+    "print_date": "2027-01-13",
+    "editor": "Wyna Liu",
+    "categories": [
+      {
+        "title": "AMAZE",
+        "cards": [
+          {
+            "content": "AWE",
+            "position": 15
+          },
+          {
+            "content": "FLOOR",
+            "position": 7
+          },
+          {
+            "content": "THRILL",
+            "position": 13
+          },
+          {
+            "content": "WOW",
+            "position": 0
+          }
+        ]
+      },
+      {
+        "title": "THINGS YOU CAN DO TO A LAWN",
+        "cards": [
+          {
+            "content": "EDGE",
+            "position": 11
+          },
+          {
+            "content": "MOW",
+            "position": 3
+          },
+          {
+            "content": "RAKE",
+            "position": 14
+          },
+          {
+            "content": "WEED",
+            "position": 6
+          }
+        ]
+      },
+      {
+        "title": "WHAT \"12\" MIGHT REPRESENT",
+        "cards": [
+          {
+            "content": "DECEMBER",
+            "position": 12
+          },
+          {
+            "content": "DOZEN",
+            "position": 10
+          },
+          {
+            "content": "MIDNIGHT",
+            "position": 8
+          },
+          {
+            "content": "NOON",
+            "position": 5
+          }
+        ]
+      },
+      {
+        "title": "STAGE ___",
+        "cards": [
+          {
+            "content": "DIVE",
+            "position": 4
+          },
+          {
+            "content": "FRIGHT",
+            "position": 9
+          },
+          {
+            "content": "MOM",
+            "position": 2
+          },
+          {
+            "content": "WHISPER",
+            "position": 1
+          }
+        ]
+      }
     ],
-    "results": []
+    "stream": "daily",
+    "tags": [
+      "variant:4x4"
+    ]
   },
   "2027-01-14": {
     "status": "OK",
@@ -121121,11 +121210,100 @@
     ]
   },
   "2027-01-15": {
-    "status": "ERROR",
-    "errors": [
-      "Not Found"
+    "status": "OK",
+    "id": 1445,
+    "print_date": "2027-01-15",
+    "editor": "Wyna Liu",
+    "categories": [
+      {
+        "title": "CARD GAMES",
+        "cards": [
+          {
+            "content": "CRAZY EIGHTS",
+            "position": 7
+          },
+          {
+            "content": "EGYPTIAN RATSCREW",
+            "position": 12
+          },
+          {
+            "content": "GIN RUMMY",
+            "position": 10
+          },
+          {
+            "content": "PAI GOW",
+            "position": 15
+          }
+        ]
+      },
+      {
+        "title": "THINGS THAT COME IN AEROSOL CANS",
+        "cards": [
+          {
+            "content": "BUG SPRAY",
+            "position": 8
+          },
+          {
+            "content": "DRY SHAMPOO",
+            "position": 3
+          },
+          {
+            "content": "SILLY STRING",
+            "position": 0
+          },
+          {
+            "content": "WHIPPED CREAM",
+            "position": 6
+          }
+        ]
+      },
+      {
+        "title": "MUSICAL DUOS",
+        "cards": [
+          {
+            "content": "DAFT PUNK",
+            "position": 4
+          },
+          {
+            "content": "INDIGO GIRLS",
+            "position": 13
+          },
+          {
+            "content": "MOBB DEEP",
+            "position": 11
+          },
+          {
+            "content": "SOFT CELL",
+            "position": 1
+          }
+        ]
+      },
+      {
+        "title": "ENDING IN PUNCTUATION MARKS",
+        "cards": [
+          {
+            "content": "ASCENDING COLON",
+            "position": 14
+          },
+          {
+            "content": "GRACE PERIOD",
+            "position": 9
+          },
+          {
+            "content": "MAD DASH",
+            "position": 2
+          },
+          {
+            "content": "TAX BRACKET",
+            "position": 5
+          }
+        ]
+      }
     ],
-    "results": []
+    "stream": "daily",
+    "tags": [
+      "variant:4x4"
+    ]
   },
   "2027-01-16": {
     "status": "OK",
@@ -121320,11 +121498,100 @@
     ]
   },
   "2027-01-18": {
-    "status": "ERROR",
-    "errors": [
-      "Not Found"
+    "status": "OK",
+    "id": 1444,
+    "print_date": "2027-01-18",
+    "editor": "Wyna Liu",
+    "categories": [
+      {
+        "title": "FREQUENT VISITORS",
+        "cards": [
+          {
+            "content": "DENIZEN",
+            "position": 15
+          },
+          {
+            "content": "FIXTURE",
+            "position": 9
+          },
+          {
+            "content": "HABITUÉ",
+            "position": 12
+          },
+          {
+            "content": "REGULAR",
+            "position": 0
+          }
+        ]
+      },
+      {
+        "title": "ASSOCIATED WITH A SÉANCE",
+        "cards": [
+          {
+            "content": "CANDLE",
+            "position": 7
+          },
+          {
+            "content": "MEDIUM",
+            "position": 4
+          },
+          {
+            "content": "OUIJA BOARD",
+            "position": 13
+          },
+          {
+            "content": "SPIRIT",
+            "position": 1
+          }
+        ]
+      },
+      {
+        "title": "OVEN BUTTONS",
+        "cards": [
+          {
+            "content": "BAKE",
+            "position": 11
+          },
+          {
+            "content": "BROIL",
+            "position": 14
+          },
+          {
+            "content": "LIGHT",
+            "position": 6
+          },
+          {
+            "content": "TIMER",
+            "position": 8
+          }
+        ]
+      },
+      {
+        "title": "___ METAL",
+        "cards": [
+          {
+            "content": "HEAVY",
+            "position": 5
+          },
+          {
+            "content": "PRECIOUS",
+            "position": 2
+          },
+          {
+            "content": "SCRAP",
+            "position": 10
+          },
+          {
+            "content": "SHEET",
+            "position": 3
+          }
+        ]
+      }
     ],
-    "results": []
+    "stream": "daily",
+    "tags": [
+      "variant:4x4"
+    ]
   },
   "2027-01-19": {
     "status": "OK",
@@ -121423,11 +121690,100 @@
     ]
   },
   "2027-01-20": {
-    "status": "ERROR",
-    "errors": [
-      "Not Found"
+    "status": "OK",
+    "id": 1443,
+    "print_date": "2027-01-20",
+    "editor": "Wyna Liu",
+    "categories": [
+      {
+        "title": "SLANG FOR MONEY",
+        "cards": [
+          {
+            "content": "BREAD",
+            "position": 8
+          },
+          {
+            "content": "LETTUCE",
+            "position": 1
+          },
+          {
+            "content": "PAPER",
+            "position": 13
+          },
+          {
+            "content": "SCRATCH",
+            "position": 12
+          }
+        ]
+      },
+      {
+        "title": "THINGS WITH HOLES",
+        "cards": [
+          {
+            "content": "CROCS",
+            "position": 6
+          },
+          {
+            "content": "PEGBOARD",
+            "position": 14
+          },
+          {
+            "content": "PICKLEBALL",
+            "position": 11
+          },
+          {
+            "content": "SWISS CHEESE",
+            "position": 3
+          }
+        ]
+      },
+      {
+        "title": "PALE PINK-BEIGE THINGS",
+        "cards": [
+          {
+            "content": "BAND-AID",
+            "position": 4
+          },
+          {
+            "content": "BOLOGNA",
+            "position": 7
+          },
+          {
+            "content": "CALAMINE LOTION",
+            "position": 10
+          },
+          {
+            "content": "SILLY PUTTY",
+            "position": 2
+          }
+        ]
+      },
+      {
+        "title": "STARTING WITH LIQUORS",
+        "cards": [
+          {
+            "content": "GINGHAM",
+            "position": 5
+          },
+          {
+            "content": "PISCOPO",
+            "position": 15
+          },
+          {
+            "content": "RUMBLE",
+            "position": 9
+          },
+          {
+            "content": "SCOTCH TAPE",
+            "position": 0
+          }
+        ]
+      }
     ],
-    "results": []
+    "stream": "daily",
+    "tags": [
+      "variant:4x4"
+    ]
   },
   "2027-01-21": {
     "status": "ERROR",
@@ -121437,18 +121793,196 @@
     "results": []
   },
   "2027-01-22": {
-    "status": "ERROR",
-    "errors": [
-      "Not Found"
+    "status": "OK",
+    "id": 1442,
+    "print_date": "2027-01-22",
+    "editor": "Wyna Liu",
+    "categories": [
+      {
+        "title": "THINGS KNOWN FOR BEING TALL",
+        "cards": [
+          {
+            "content": "GIRAFFE",
+            "position": 5
+          },
+          {
+            "content": "GRANDFATHER CLOCK",
+            "position": 10
+          },
+          {
+            "content": "SKYSCRAPER",
+            "position": 13
+          },
+          {
+            "content": "TOP HAT",
+            "position": 2
+          }
+        ]
+      },
+      {
+        "title": "ASSORTED",
+        "cards": [
+          {
+            "content": "DIVERSE",
+            "position": 12
+          },
+          {
+            "content": "MANIFOLD",
+            "position": 7
+          },
+          {
+            "content": "SUNDRY",
+            "position": 4
+          },
+          {
+            "content": "VARIOUS",
+            "position": 14
+          }
+        ]
+      },
+      {
+        "title": "THINGS WITH RADIATING POINTS",
+        "cards": [
+          {
+            "content": "ASTERISK",
+            "position": 11
+          },
+          {
+            "content": "COMPASS ROSE",
+            "position": 8
+          },
+          {
+            "content": "SNOWFLAKE",
+            "position": 1
+          },
+          {
+            "content": "STARFISH",
+            "position": 3
+          }
+        ]
+      },
+      {
+        "title": "ENDING IN REFLECTIVE QUALITIES",
+        "cards": [
+          {
+            "content": "BALUSTER",
+            "position": 9
+          },
+          {
+            "content": "MOONSHINE",
+            "position": 0
+          },
+          {
+            "content": "PANGLOSS",
+            "position": 6
+          },
+          {
+            "content": "PUSHEEN",
+            "position": 15
+          }
+        ]
+      }
     ],
-    "results": []
+    "stream": "daily",
+    "tags": [
+      "variant:4x4"
+    ]
   },
   "2027-01-23": {
-    "status": "ERROR",
-    "errors": [
-      "Not Found"
+    "status": "OK",
+    "id": 1446,
+    "print_date": "2027-01-23",
+    "editor": "Wyna Liu",
+    "categories": [
+      {
+        "title": "SEEN AT A MARINA",
+        "cards": [
+          {
+            "content": "BOAT",
+            "position": 0
+          },
+          {
+            "content": "BUOY",
+            "position": 12
+          },
+          {
+            "content": "DOCK",
+            "position": 10
+          },
+          {
+            "content": "SEAGULL",
+            "position": 5
+          }
+        ]
+      },
+      {
+        "title": "U.S. \"BELT\" REGIONS",
+        "cards": [
+          {
+            "content": "BIBLE",
+            "position": 15
+          },
+          {
+            "content": "CORN",
+            "position": 1
+          },
+          {
+            "content": "RUST",
+            "position": 6
+          },
+          {
+            "content": "SUN",
+            "position": 9
+          }
+        ]
+      },
+      {
+        "title": "\"BACK TO THE FUTURE\" STARS",
+        "cards": [
+          {
+            "content": "FOX",
+            "position": 3
+          },
+          {
+            "content": "GLOVER",
+            "position": 13
+          },
+          {
+            "content": "LLOYD",
+            "position": 11
+          },
+          {
+            "content": "THOMPSON",
+            "position": 8
+          }
+        ]
+      },
+      {
+        "title": "___ SCRATCH",
+        "cards": [
+          {
+            "content": "CHICKEN",
+            "position": 2
+          },
+          {
+            "content": "OLD",
+            "position": 4
+          },
+          {
+            "content": "RECORD",
+            "position": 7
+          },
+          {
+            "content": "UP TO",
+            "position": 14
+          }
+        ]
+      }
     ],
-    "results": []
+    "stream": "daily",
+    "tags": [
+      "variant:4x4"
+    ]
   },
   "2027-01-24": {
     "status": "ERROR",
@@ -121458,11 +121992,100 @@
     "results": []
   },
   "2027-01-25": {
-    "status": "ERROR",
-    "errors": [
-      "Not Found"
+    "status": "OK",
+    "id": 1447,
+    "print_date": "2027-01-25",
+    "editor": "Wyna Liu",
+    "categories": [
+      {
+        "title": "PLACE TO SHOP",
+        "cards": [
+          {
+            "content": "MALL",
+            "position": 15
+          },
+          {
+            "content": "MARKET",
+            "position": 6
+          },
+          {
+            "content": "OUTLET",
+            "position": 0
+          },
+          {
+            "content": "STORE",
+            "position": 13
+          }
+        ]
+      },
+      {
+        "title": "ADVERTISE",
+        "cards": [
+          {
+            "content": "HYPE",
+            "position": 14
+          },
+          {
+            "content": "PITCH",
+            "position": 10
+          },
+          {
+            "content": "PLUG",
+            "position": 2
+          },
+          {
+            "content": "PROMOTE",
+            "position": 7
+          }
+        ]
+      },
+      {
+        "title": "KINDS OF CHEESE",
+        "cards": [
+          {
+            "content": "AMERICAN",
+            "position": 12
+          },
+          {
+            "content": "BLUE",
+            "position": 4
+          },
+          {
+            "content": "GOAT",
+            "position": 9
+          },
+          {
+            "content": "JACK",
+            "position": 3
+          }
+        ]
+      },
+      {
+        "title": "STARTING WITH PUNCHING WORDS",
+        "cards": [
+          {
+            "content": "BELTWAY",
+            "position": 1
+          },
+          {
+            "content": "CLOCKWISE",
+            "position": 11
+          },
+          {
+            "content": "SLUGGISH",
+            "position": 8
+          },
+          {
+            "content": "SOCKET",
+            "position": 5
+          }
+        ]
+      }
     ],
-    "results": []
+    "stream": "daily",
+    "tags": [
+      "variant:4x4"
+    ]
   },
   "2027-01-26": {
     "status": "ERROR",
@@ -121500,6 +122123,13 @@
     "results": []
   },
   "2027-01-31": {
+    "status": "ERROR",
+    "errors": [
+      "Not Found"
+    ],
+    "results": []
+  },
+  "2027-02-01": {
     "status": "ERROR",
     "errors": [
       "Not Found"
